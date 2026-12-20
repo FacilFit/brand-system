@@ -2,7 +2,7 @@
 
 The logo, the wordmark and the symbol of FácilFit, a company of [actuar.group](https://actuar-group.github.io/brand-system/), with their usage rules and every file ready to download.
 
-`index.html` is the brand system page (in Portuguese), live at https://actuar.github.io/facilfit-brand-system/.
+`index.html` is the brand system page (in Portuguese), live at https://facilfit.github.io/brand-system/.
 
 ## The idea
 
@@ -90,7 +90,7 @@ The site sets headings in AmpleSoft Pro, a commercial typeface, and body text in
 
 ## Download
 
-The whole kit in one file: [facilfit-brand-kit.zip](https://github.com/Actuar/facilfit-brand-system/releases/latest/download/facilfit-brand-kit.zip). It is rebuilt on every change to `main`.
+The whole kit in one file: [facilfit-brand-kit.zip](https://github.com/facilfit/brand-system/releases/latest/download/facilfit-brand-kit.zip). It is rebuilt on every change to `main`.
 
 ## Brand systems of the group
 
